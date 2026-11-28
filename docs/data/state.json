@@ -71,7 +71,7 @@
    "Cordelières": 10
   },
   "Samedi 12 décembre": {
-   "Rigoulot - La Plaine": 55,
+   "Rigoulot - La Plaine": 54,
    "Elisabeth": 39,
    "Dunois": 24,
    "Moureu - Baudricourt": 18,
@@ -81,7 +81,7 @@
   },
   "Dimanche 13 décembre": {
    "Rigoulot - La Plaine": 39,
-   "Elisabeth": 34,
+   "Elisabeth": 33,
    "Poterne des Peupliers": 16,
    "Georges Carpentier": 13,
    "Dunois": 12,
@@ -178,5 +178,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-11-29 00:01:11"
+ "last_run": "2026-11-29 00:02:25"
 }
