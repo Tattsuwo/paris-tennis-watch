@@ -16,7 +16,6 @@
   "Samedi 12 décembre"
  ],
  "sentinel_days": [
-  "Dimanche 29 novembre",
   "Lundi 30 novembre",
   "Mardi 01 décembre",
   "Mercredi 02 décembre",
@@ -178,5 +177,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-11-29 12:58:26"
+ "last_run": "2026-11-29 13:01:08"
 }
