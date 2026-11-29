@@ -71,7 +71,7 @@
   },
   "Samedi 12 décembre": {
    "Rigoulot - La Plaine": 47,
-   "Elisabeth": 30,
+   "Elisabeth": 29,
    "Dunois": 24,
    "Cordelières": 16,
    "Moureu - Baudricourt": 14,
@@ -97,7 +97,7 @@
    "Poterne des Peupliers": 4
   }
  },
- "horaires_ts": "2026-11-29 19:04:25",
+ "horaires_ts": "2026-11-29 19:14:27",
  "remplissage": {
   "Lundi 07 décembre": {
    "ouverture": "2026-11-23 02:32:21",
@@ -177,5 +177,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-11-29 19:12:25"
+ "last_run": "2026-11-29 19:14:27"
 }
