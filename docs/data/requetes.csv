@@ -5424,3 +5424,4 @@ timestamp,statut,nb_jours,dernier_jour,detail
 2026-11-29 17:30:56,ok,14,Dimanche 13 décembre,
 2026-11-29 17:32:27,ok,14,Dimanche 13 décembre,
 2026-11-29 17:34:25,ok,14,Dimanche 13 décembre,
+2026-11-29 17:36:27,erreur,,,"HTTPSConnectionPool(host='tennispadel.paris.fr', port=443): Max retries exceeded with url: /tennispadel/jsp/site/Portal.jsp?page=paristennis&sport=1 (Caused by ConnectTimeoutError(<HTTPSConnection(hos"
