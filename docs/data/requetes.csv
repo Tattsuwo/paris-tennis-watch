@@ -6635,4 +6635,4 @@ timestamp,statut,nb_jours,dernier_jour,detail
 2026-12-01 09:54:33,ok,15,Mardi 15 décembre,
 2026-12-01 09:56:27,ok,15,Mardi 15 décembre,
 2026-12-01 09:58:26,ok,15,Mardi 15 décembre,
-2026-12-01 10:01:10,ok,15,Mardi 15 décembre,
+2026-12-01 10:03:51,erreur,,,aucune date trouvée (la page a peut-être changé)
