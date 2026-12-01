@@ -6410,3 +6410,4 @@ timestamp,statut,nb_jours,dernier_jour,detail
 2026-12-01 02:24:28,ok,14,Lundi 14 décembre,
 2026-12-01 02:26:26,ok,14,Lundi 14 décembre,
 2026-12-01 02:28:25,ok,14,Lundi 14 décembre,
+2026-12-01 02:30:57,erreur,,,404 Client Error: Not Found for url: https://tennispadel.paris.fr/tennispadel/jsp/site/Portal.jsp?page=paristennis&sport=1
