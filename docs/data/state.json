@@ -91,10 +91,10 @@
   "Vendredi 04 décembre": {
    "Rigoulot - La Plaine": 38,
    "Dunois": 21,
-   "Elisabeth": 17,
+   "Elisabeth": 18,
    "Moureu - Baudricourt": 7,
    "Cordelières": 3,
-   "Georges Carpentier": 1
+   "Georges Carpentier": 2
   }
  },
  "horaires_ts": "2026-12-01 20:02:29",
@@ -187,5 +187,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-01 20:04:29"
+ "last_run": "2026-12-01 20:06:38"
 }
