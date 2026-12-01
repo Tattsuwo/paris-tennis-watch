@@ -44,7 +44,7 @@
  },
  "centres": {
   "Vendredi 11 décembre": {
-   "Rigoulot - La Plaine": 72,
+   "Rigoulot - La Plaine": 71,
    "Elisabeth": 36,
    "Moureu - Baudricourt": 30,
    "Dunois": 28,
@@ -92,7 +92,7 @@
    "Rigoulot - La Plaine": 39,
    "Dunois": 23,
    "Elisabeth": 16,
-   "Moureu - Baudricourt": 10,
+   "Moureu - Baudricourt": 9,
    "Cordelières": 3,
    "Georges Carpentier": 1,
    "Poterne des Peupliers": 1
@@ -188,5 +188,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-01 16:04:27"
+ "last_run": "2026-12-01 16:06:41"
 }
