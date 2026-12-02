@@ -64,7 +64,7 @@
   "Lundi 14 décembre": {
    "Rigoulot - La Plaine": 72,
    "Elisabeth": 48,
-   "Moureu - Baudricourt": 32,
+   "Moureu - Baudricourt": 31,
    "Dunois": 26,
    "Georges Carpentier": 16,
    "Poterne des Peupliers": 16,
@@ -208,5 +208,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-02 14:52:25"
+ "last_run": "2026-12-02 14:54:32"
 }
