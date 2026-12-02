@@ -86,7 +86,7 @@
    "Moureu - Baudricourt": 16,
    "Georges Carpentier": 10,
    "Cordelières": 9,
-   "Poterne des Peupliers": 7
+   "Poterne des Peupliers": 6
   },
   "Vendredi 04 décembre": {
    "Rigoulot - La Plaine": 39,
@@ -105,7 +105,7 @@
    "Cordelières": 10
   }
  },
- "horaires_ts": "2026-12-02 02:44:23",
+ "horaires_ts": "2026-12-02 02:54:25",
  "remplissage": {
   "Lundi 07 décembre": {
    "ouverture": "2026-11-23 02:32:21",
@@ -208,5 +208,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-02 02:52:28"
+ "last_run": "2026-12-02 02:54:25"
 }
