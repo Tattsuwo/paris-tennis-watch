@@ -54,7 +54,7 @@
   },
   "Lundi 14 décembre": {
    "Rigoulot - La Plaine": 71,
-   "Elisabeth": 46,
+   "Elisabeth": 47,
    "Moureu - Baudricourt": 31,
    "Dunois": 26,
    "Georges Carpentier": 16,
@@ -107,7 +107,7 @@
    "Cordelières": 9
   }
  },
- "horaires_ts": "2026-12-03 05:44:38",
+ "horaires_ts": "2026-12-03 05:54:28",
  "remplissage": {
   "Lundi 07 décembre": {
    "ouverture": "2026-11-23 02:32:21",
@@ -214,5 +214,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-03 05:52:25"
+ "last_run": "2026-12-03 05:54:28"
 }
