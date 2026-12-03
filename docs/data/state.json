@@ -107,7 +107,7 @@
    "Cordelières": 9
   }
  },
- "horaires_ts": "2026-12-03 04:14:25",
+ "horaires_ts": "2026-12-03 04:24:31",
  "remplissage": {
   "Lundi 07 décembre": {
    "ouverture": "2026-11-23 02:32:21",
@@ -214,5 +214,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-03 04:22:35"
+ "last_run": "2026-12-03 04:24:31"
 }
