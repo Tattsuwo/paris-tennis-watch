@@ -64,7 +64,7 @@
   "Mardi 15 décembre": {
    "Rigoulot - La Plaine": 78,
    "Elisabeth": 47,
-   "Dunois": 26,
+   "Dunois": 25,
    "Georges Carpentier": 20,
    "Moureu - Baudricourt": 20,
    "Poterne des Peupliers": 16,
@@ -214,5 +214,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-03 04:04:26"
+ "last_run": "2026-12-03 04:06:34"
 }
