@@ -54,7 +54,7 @@
   },
   "Lundi 14 décembre": {
    "Rigoulot - La Plaine": 70,
-   "Elisabeth": 46,
+   "Elisabeth": 48,
    "Moureu - Baudricourt": 30,
    "Dunois": 26,
    "Georges Carpentier": 16,
@@ -214,5 +214,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-03 12:40:43"
+ "last_run": "2026-12-03 12:42:40"
 }
