@@ -43,7 +43,7 @@
  },
  "centres": {
   "Dimanche 13 décembre": {
-   "Rigoulot - La Plaine": 18,
+   "Rigoulot - La Plaine": 17,
    "Elisabeth": 14,
    "Dunois": 11,
    "Moureu - Baudricourt": 6,
@@ -210,5 +210,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-03 22:06:31"
+ "last_run": "2026-12-03 22:08:30"
 }
