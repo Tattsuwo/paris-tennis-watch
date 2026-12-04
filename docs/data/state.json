@@ -94,7 +94,7 @@
    "Moureu - Baudricourt": 18,
    "Poterne des Peupliers": 11,
    "Cordelières": 9,
-   "Georges Carpentier": 6
+   "Georges Carpentier": 5
   }
  },
  "horaires_ts": "2026-12-04 23:04:27",
@@ -208,5 +208,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-04 23:10:44"
+ "last_run": "2026-12-04 23:12:27"
 }
