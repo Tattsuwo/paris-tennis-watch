@@ -29,9 +29,10 @@
   "Lundi 14 décembre",
   "Mardi 15 décembre",
   "Mercredi 16 décembre",
-  "Jeudi 17 décembre"
+  "Jeudi 17 décembre",
+  "Vendredi 18 décembre"
  ],
- "dernier_jour_ouvert": "Jeudi 17 décembre",
+ "dernier_jour_ouvert": "Vendredi 18 décembre",
  "arr": {
   "Dunois": "13e",
   "Moureu - Baudricourt": "13e",
@@ -78,6 +79,15 @@
    "Poterne des Peupliers": 15,
    "Cordelières": 9
   },
+  "Vendredi 18 décembre": {
+   "Rigoulot - La Plaine": 86,
+   "Elisabeth": 48,
+   "Moureu - Baudricourt": 37,
+   "Dunois": 28,
+   "Poterne des Peupliers": 24,
+   "Georges Carpentier": 16,
+   "Cordelières": 10
+  },
   "Vendredi 04 décembre": {
    "Rigoulot - La Plaine": 36,
    "Dunois": 18,
@@ -95,7 +105,7 @@
    "Cordelières": 9
   }
  },
- "horaires_ts": "2026-12-04 02:28:40",
+ "horaires_ts": "2026-12-04 02:34:27",
  "remplissage": {
   "Lundi 07 décembre": {
    "ouverture": "2026-11-23 02:32:21",
@@ -142,9 +152,13 @@
   "Jeudi 17 décembre": {
    "ouverture": "2026-12-03 02:34:28",
    "n0": 228
+  },
+  "Vendredi 18 décembre": {
+   "ouverture": "2026-12-04 02:34:27",
+   "n0": 249
   }
  },
- "max_jour": "2026-12-17",
+ "max_jour": "2026-12-18",
  "ouv_centres": {
   "Vendredi 11 décembre": {
    "Moureu - Baudricourt": "2026-11-27 02:34:25",
@@ -190,8 +204,19 @@
    "Cordelières": "2026-12-03 02:34:28",
    "Elisabeth": "2026-12-03 02:34:28",
    "Rigoulot - La Plaine": "2026-12-03 02:34:28"
+  },
+  "Vendredi 18 décembre": {
+   "Moureu - Baudricourt": "2026-12-04 02:34:27",
+   "Dunois": "2026-12-04 02:34:27",
+   "Poterne des Peupliers": "2026-12-04 02:34:27",
+   "Georges Carpentier": "2026-12-04 02:34:27",
+   "Cordelières": "2026-12-04 02:34:27",
+   "Elisabeth": "2026-12-04 02:34:27",
+   "Rigoulot - La Plaine": "2026-12-04 02:34:27"
   }
  },
- "alertes_libres": [],
- "last_run": "2026-12-04 02:32:26"
+ "alertes_libres": [
+  "83543bb4d60767da"
+ ],
+ "last_run": "2026-12-04 02:34:27"
 }
