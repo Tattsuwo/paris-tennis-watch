@@ -84,7 +84,7 @@
    "Elisabeth": 48,
    "Moureu - Baudricourt": 37,
    "Dunois": 28,
-   "Poterne des Peupliers": 23,
+   "Poterne des Peupliers": 21,
    "Georges Carpentier": 16,
    "Cordelières": 10
   },
@@ -105,7 +105,7 @@
    "Cordelières": 9
   }
  },
- "horaires_ts": "2026-12-04 03:14:28",
+ "horaires_ts": "2026-12-04 03:24:28",
  "remplissage": {
   "Lundi 07 décembre": {
    "ouverture": "2026-11-23 02:32:21",
@@ -215,8 +215,6 @@
    "Rigoulot - La Plaine": "2026-12-04 02:34:27"
   }
  },
- "alertes_libres": [
-  "83543bb4d60767da"
- ],
- "last_run": "2026-12-04 03:22:28"
+ "alertes_libres": [],
+ "last_run": "2026-12-04 03:24:28"
 }
