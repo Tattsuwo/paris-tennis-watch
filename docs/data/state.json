@@ -75,12 +75,12 @@
    "Elisabeth": 38,
    "Moureu - Baudricourt": 31,
    "Dunois": 26,
-   "Georges Carpentier": 20,
+   "Georges Carpentier": 19,
    "Poterne des Peupliers": 15,
    "Cordelières": 9
   },
   "Vendredi 18 décembre": {
-   "Rigoulot - La Plaine": 86,
+   "Rigoulot - La Plaine": 85,
    "Elisabeth": 48,
    "Moureu - Baudricourt": 37,
    "Dunois": 28,
@@ -218,5 +218,5 @@
  "alertes_libres": [
   "83543bb4d60767da"
  ],
- "last_run": "2026-12-04 03:16:26"
+ "last_run": "2026-12-04 03:18:27"
 }
