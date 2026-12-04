@@ -100,8 +100,8 @@
    "Dunois": 28,
    "Moureu - Baudricourt": 24,
    "Poterne des Peupliers": 14,
-   "Georges Carpentier": 10,
-   "Cordelières": 9
+   "Cordelières": 9,
+   "Georges Carpentier": 9
   }
  },
  "horaires_ts": "2026-12-04 14:24:39",
@@ -215,5 +215,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-04 14:28:24"
+ "last_run": "2026-12-04 14:31:00"
 }
