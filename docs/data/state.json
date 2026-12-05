@@ -89,7 +89,7 @@
    "Poterne des Peupliers": 7
   },
   "Vendredi 11 décembre": {
-   "Rigoulot - La Plaine": 51,
+   "Rigoulot - La Plaine": 50,
    "Dunois": 28,
    "Elisabeth": 24,
    "Moureu - Baudricourt": 18,
@@ -213,5 +213,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-05 11:48:23"
+ "last_run": "2026-12-05 11:50:41"
 }
