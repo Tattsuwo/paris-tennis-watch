@@ -73,7 +73,7 @@
   "Vendredi 18 décembre": {
    "Rigoulot - La Plaine": 79,
    "Elisabeth": 41,
-   "Moureu - Baudricourt": 32,
+   "Moureu - Baudricourt": 31,
    "Dunois": 28,
    "Poterne des Peupliers": 20,
    "Georges Carpentier": 15,
@@ -89,7 +89,7 @@
    "Poterne des Peupliers": 7
   },
   "Vendredi 11 décembre": {
-   "Rigoulot - La Plaine": 54,
+   "Rigoulot - La Plaine": 53,
    "Dunois": 28,
    "Elisabeth": 24,
    "Moureu - Baudricourt": 18,
@@ -98,7 +98,7 @@
    "Georges Carpentier": 3
   }
  },
- "horaires_ts": "2026-12-05 09:12:26",
+ "horaires_ts": "2026-12-05 09:22:23",
  "remplissage": {
   "Lundi 07 décembre": {
    "ouverture": "2026-11-23 02:32:21",
@@ -213,5 +213,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-05 09:20:42"
+ "last_run": "2026-12-05 09:22:23"
 }
