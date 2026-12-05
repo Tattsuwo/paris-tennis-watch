@@ -48,7 +48,7 @@
    "Dunois": 25,
    "Moureu - Baudricourt": 20,
    "Georges Carpentier": 16,
-   "Poterne des Peupliers": 14,
+   "Poterne des Peupliers": 15,
    "Cordelières": 11
   },
   "Mercredi 16 décembre": {
@@ -85,7 +85,7 @@
    "Moureu - Baudricourt": 17,
    "Cordelières": 16,
    "Georges Carpentier": 8,
-   "Poterne des Peupliers": 6
+   "Poterne des Peupliers": 7
   },
   "Vendredi 11 décembre": {
    "Rigoulot - La Plaine": 46,
@@ -212,5 +212,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-05 23:28:25"
+ "last_run": "2026-12-05 23:30:50"
 }
