@@ -44,7 +44,7 @@
  "centres": {
   "Mercredi 16 décembre": {
    "Elisabeth": 35,
-   "Rigoulot - La Plaine": 26,
+   "Rigoulot - La Plaine": 27,
    "Dunois": 24,
    "Moureu - Baudricourt": 13,
    "Cordelières": 9,
@@ -89,7 +89,7 @@
   },
   "Vendredi 11 décembre": {
    "Rigoulot - La Plaine": 47,
-   "Dunois": 27,
+   "Dunois": 28,
    "Elisabeth": 23,
    "Moureu - Baudricourt": 12,
    "Poterne des Peupliers": 7,
@@ -218,5 +218,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-06 19:54:32"
+ "last_run": "2026-12-06 19:56:24"
 }
