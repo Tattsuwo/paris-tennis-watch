@@ -43,7 +43,7 @@
  },
  "centres": {
   "Mercredi 16 décembre": {
-   "Elisabeth": 37,
+   "Elisabeth": 36,
    "Rigoulot - La Plaine": 27,
    "Dunois": 24,
    "Moureu - Baudricourt": 14,
@@ -216,5 +216,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-06 12:48:26"
+ "last_run": "2026-12-06 12:50:41"
 }
