@@ -92,8 +92,7 @@
    "Dunois": 27,
    "Elisabeth": 21,
    "Moureu - Baudricourt": 8,
-   "Cordelières": 5,
-   "Poterne des Peupliers": 1
+   "Cordelières": 5
   }
  },
  "horaires_ts": "2026-12-07 21:34:38",
@@ -221,5 +220,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-07 21:34:38"
+ "last_run": "2026-12-07 21:36:27"
 }
