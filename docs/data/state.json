@@ -44,7 +44,7 @@
  "centres": {
   "Jeudi 17 décembre": {
    "Rigoulot - La Plaine": 65,
-   "Elisabeth": 36,
+   "Elisabeth": 35,
    "Dunois": 25,
    "Moureu - Baudricourt": 25,
    "Georges Carpentier": 17,
@@ -220,5 +220,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-07 23:16:25"
+ "last_run": "2026-12-07 23:18:25"
 }
