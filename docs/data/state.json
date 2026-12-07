@@ -43,7 +43,7 @@
  },
  "centres": {
   "Vendredi 18 décembre": {
-   "Rigoulot - La Plaine": 77,
+   "Rigoulot - La Plaine": 76,
    "Elisabeth": 37,
    "Dunois": 28,
    "Moureu - Baudricourt": 28,
@@ -86,7 +86,7 @@
    "Cordelières": 4
   }
  },
- "horaires_ts": "2026-12-08 00:24:29",
+ "horaires_ts": "2026-12-08 00:34:25",
  "remplissage": {
   "Lundi 07 décembre": {
    "ouverture": "2026-11-23 02:32:21",
@@ -202,5 +202,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-08 00:32:26"
+ "last_run": "2026-12-08 00:34:25"
 }
