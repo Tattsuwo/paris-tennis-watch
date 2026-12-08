@@ -91,12 +91,12 @@
   "Vendredi 11 décembre": {
    "Rigoulot - La Plaine": 42,
    "Dunois": 27,
-   "Elisabeth": 19,
+   "Elisabeth": 17,
    "Moureu - Baudricourt": 9,
    "Cordelières": 4
   }
  },
- "horaires_ts": "2026-12-08 15:16:28",
+ "horaires_ts": "2026-12-08 15:26:25",
  "remplissage": {
   "Lundi 07 décembre": {
    "ouverture": "2026-11-23 02:32:21",
@@ -225,5 +225,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-08 15:24:25"
+ "last_run": "2026-12-08 15:26:25"
 }
