@@ -68,7 +68,7 @@
    "Cordelières": 17,
    "Georges Carpentier": 8,
    "Moureu - Baudricourt": 6,
-   "Poterne des Peupliers": 6
+   "Poterne des Peupliers": 5
   },
   "Lundi 21 décembre": {
    "Rigoulot - La Plaine": 77,
@@ -225,5 +225,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-08 06:42:25"
+ "last_run": "2026-12-08 06:44:31"
 }
