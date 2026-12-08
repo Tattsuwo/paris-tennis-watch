@@ -97,7 +97,7 @@
    "Poterne des Peupliers": 1
   }
  },
- "horaires_ts": "2026-12-08 20:48:24",
+ "horaires_ts": "2026-12-08 20:58:26",
  "remplissage": {
   "Lundi 07 décembre": {
    "ouverture": "2026-11-23 02:32:21",
@@ -226,5 +226,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-08 20:56:27"
+ "last_run": "2026-12-08 20:58:26"
 }
