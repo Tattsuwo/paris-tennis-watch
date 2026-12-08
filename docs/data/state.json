@@ -66,8 +66,8 @@
    "Elisabeth": 19,
    "Cordelières": 17,
    "Georges Carpentier": 6,
-   "Poterne des Peupliers": 5,
-   "Moureu - Baudricourt": 4
+   "Moureu - Baudricourt": 4,
+   "Poterne des Peupliers": 4
   },
   "Lundi 21 décembre": {
    "Rigoulot - La Plaine": 76,
@@ -225,5 +225,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-08 19:48:27"
+ "last_run": "2026-12-08 19:50:40"
 }
