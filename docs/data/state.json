@@ -16,7 +16,6 @@
   "Mardi 22 décembre"
  ],
  "sentinel_days": [
-  "Mercredi 09 décembre",
   "Jeudi 10 décembre",
   "Vendredi 11 décembre",
   "Samedi 12 décembre",
@@ -53,7 +52,7 @@
    "Poterne des Peupliers": 5
   },
   "Dimanche 20 décembre": {
-   "Rigoulot - La Plaine": 39,
+   "Rigoulot - La Plaine": 37,
    "Dunois": 20,
    "Cordelières": 17,
    "Elisabeth": 15,
@@ -248,5 +247,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-09 20:58:29"
+ "last_run": "2026-12-09 21:01:14"
 }
