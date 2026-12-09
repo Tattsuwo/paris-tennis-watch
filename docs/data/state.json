@@ -77,7 +77,7 @@
    "Dunois": 26,
    "Cordelières": 24,
    "Georges Carpentier": 22,
-   "Poterne des Peupliers": 22
+   "Poterne des Peupliers": 21
   },
   "Mercredi 23 décembre": {
    "Rigoulot - La Plaine": 80,
@@ -248,5 +248,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-09 07:34:23"
+ "last_run": "2026-12-09 07:36:27"
 }
