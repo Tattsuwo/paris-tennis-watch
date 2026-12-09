@@ -1254,3 +1254,6 @@ timestamp,type,date_jeu,centre,arrondissement,avant,apres,creneau
 2026-12-09 02:34:32,nouveau_jour,Mercredi 23 décembre,Elisabeth,14e,0,65,
 2026-12-09 02:34:32,nouveau_jour,Mercredi 23 décembre,Rigoulot - La Plaine,15e,0,82,
 2026-12-09 03:14:27,liberation,Vendredi 11 décembre,Georges Carpentier,13e,,,10:00 (court 2)
+2026-12-09 04:24:24,liberation,Jeudi 10 décembre,Dunois,13e,,,18:00 (court 1)
+2026-12-09 04:24:24,liberation,Jeudi 10 décembre,Poterne des Peupliers,13e,,,16:00 (court 1)
+2026-12-09 04:24:24,liberation,Vendredi 11 décembre,Poterne des Peupliers,13e,,,10:00 (court 2)
