@@ -63,7 +63,7 @@
   },
   "Lundi 21 décembre": {
    "Rigoulot - La Plaine": 75,
-   "Elisabeth": 63,
+   "Elisabeth": 62,
    "Dunois": 28,
    "Moureu - Baudricourt": 28,
    "Poterne des Peupliers": 23,
@@ -247,5 +247,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-09 13:24:28"
+ "last_run": "2026-12-09 13:26:35"
 }
