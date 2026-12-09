@@ -91,7 +91,7 @@
   "Vendredi 11 décembre": {
    "Rigoulot - La Plaine": 40,
    "Dunois": 27,
-   "Elisabeth": 14,
+   "Elisabeth": 15,
    "Moureu - Baudricourt": 6,
    "Cordelières": 4
   },
@@ -247,5 +247,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-09 16:28:38"
+ "last_run": "2026-12-09 16:30:57"
 }
