@@ -92,7 +92,7 @@
    "Rigoulot - La Plaine": 39,
    "Dunois": 27,
    "Elisabeth": 15,
-   "Moureu - Baudricourt": 9,
+   "Moureu - Baudricourt": 8,
    "Cordelières": 4,
    "Georges Carpentier": 2
   },
@@ -248,5 +248,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-09 09:04:24"
+ "last_run": "2026-12-09 09:06:25"
 }
