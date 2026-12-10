@@ -48,7 +48,7 @@
    "Dunois": 20,
    "Cordelières": 17,
    "Elisabeth": 16,
-   "Georges Carpentier": 6,
+   "Georges Carpentier": 5,
    "Poterne des Peupliers": 4,
    "Moureu - Baudricourt": 3
   },
@@ -253,5 +253,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-10 17:08:39"
+ "last_run": "2026-12-10 17:10:50"
 }
