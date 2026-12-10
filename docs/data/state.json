@@ -16,7 +16,6 @@
   "Mercredi 23 décembre"
  ],
  "sentinel_days": [
-  "Jeudi 10 décembre",
   "Vendredi 11 décembre",
   "Samedi 12 décembre",
   "Dimanche 13 décembre",
@@ -105,7 +104,7 @@
    "Cordelières": 9
   }
  },
- "horaires_ts": "2026-12-10 20:50:43",
+ "horaires_ts": "2026-12-10 21:01:23",
  "remplissage": {
   "Lundi 07 décembre": {
    "ouverture": "2026-11-23 02:32:21",
@@ -251,5 +250,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-10 20:58:24"
+ "last_run": "2026-12-10 21:01:23"
 }
