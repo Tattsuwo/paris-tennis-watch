@@ -48,8 +48,8 @@
    "Dunois": 20,
    "Cordelières": 17,
    "Elisabeth": 16,
+   "Georges Carpentier": 6,
    "Poterne des Peupliers": 4,
-   "Georges Carpentier": 3,
    "Moureu - Baudricourt": 3
   },
   "Lundi 21 décembre": {
@@ -64,7 +64,7 @@
   "Mardi 22 décembre": {
    "Rigoulot - La Plaine": 77,
    "Elisabeth": 59,
-   "Moureu - Baudricourt": 29,
+   "Moureu - Baudricourt": 28,
    "Dunois": 26,
    "Cordelières": 24,
    "Georges Carpentier": 22,
@@ -89,7 +89,7 @@
    "Dunois": 13
   },
   "Vendredi 11 décembre": {
-   "Rigoulot - La Plaine": 41,
+   "Rigoulot - La Plaine": 43,
    "Dunois": 25,
    "Elisabeth": 15,
    "Moureu - Baudricourt": 8,
@@ -252,5 +252,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-10 16:08:29"
+ "last_run": "2026-12-10 16:10:46"
 }
