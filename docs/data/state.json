@@ -53,8 +53,8 @@
   "Mardi 22 décembre": {
    "Rigoulot - La Plaine": 77,
    "Elisabeth": 57,
-   "Moureu - Baudricourt": 27,
    "Dunois": 26,
+   "Moureu - Baudricourt": 26,
    "Cordelières": 24,
    "Georges Carpentier": 22,
    "Poterne des Peupliers": 20
@@ -215,5 +215,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-11 22:44:25"
+ "last_run": "2026-12-11 22:46:28"
 }
