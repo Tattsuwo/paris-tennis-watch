@@ -1463,3 +1463,11 @@ timestamp,type,date_jeu,centre,arrondissement,avant,apres,creneau
 2026-12-11 22:44:25,liberation,Samedi 12 décembre,Rigoulot - La Plaine,15e,,,20:00 (court 5)
 2026-12-11 22:44:25,liberation,Dimanche 13 décembre,Rigoulot - La Plaine,15e,,,14:00 (court 1)
 2026-12-11 23:24:30,liberation,Mercredi 16 décembre,Rigoulot - La Plaine,15e,,,08:00 (court 3)
+2026-12-12 00:01:16,nouveau_jour,Samedi 26 décembre,Dunois,13e,0,24,
+2026-12-12 00:01:16,nouveau_jour,Samedi 26 décembre,Georges Carpentier,13e,0,24,
+2026-12-12 00:01:16,nouveau_jour,Samedi 26 décembre,Moureu - Baudricourt,13e,0,24,
+2026-12-12 00:01:16,nouveau_jour,Samedi 26 décembre,Cordelières,13e,0,21,
+2026-12-12 00:01:16,nouveau_jour,Samedi 26 décembre,Poterne des Peupliers,13e,0,21,
+2026-12-12 00:01:16,nouveau_jour,Samedi 26 décembre,Elisabeth,14e,0,61,
+2026-12-12 00:01:16,nouveau_jour,Samedi 26 décembre,Rigoulot - La Plaine,15e,0,63,
+2026-12-12 00:01:16,liberation,Dimanche 13 décembre,Rigoulot - La Plaine,15e,,,12:00 (court 7)
