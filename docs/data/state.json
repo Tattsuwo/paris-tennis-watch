@@ -92,10 +92,10 @@
    "Moureu - Baudricourt": 25,
    "Poterne des Peupliers": 11,
    "Cordelières": 9,
-   "Georges Carpentier": 9
+   "Georges Carpentier": 8
   }
  },
- "horaires_ts": "2026-12-11 08:54:26",
+ "horaires_ts": "2026-12-11 09:04:26",
  "remplissage": {
   "Lundi 07 décembre": {
    "ouverture": "2026-11-23 02:32:21",
@@ -232,5 +232,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-11 09:02:27"
+ "last_run": "2026-12-11 09:04:26"
 }
