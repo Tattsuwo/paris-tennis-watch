@@ -53,7 +53,7 @@
   },
   "Mercredi 23 décembre": {
    "Rigoulot - La Plaine": 80,
-   "Elisabeth": 60,
+   "Elisabeth": 59,
    "Dunois": 24,
    "Georges Carpentier": 24,
    "Poterne des Peupliers": 22,
@@ -223,5 +223,5 @@
  "alertes_libres": [
   "83543bb4d60767da"
  ],
- "last_run": "2026-12-12 06:26:26"
+ "last_run": "2026-12-12 06:28:26"
 }
