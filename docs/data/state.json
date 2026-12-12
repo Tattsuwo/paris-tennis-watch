@@ -72,10 +72,10 @@
   },
   "Dimanche 27 décembre": {
    "Rigoulot - La Plaine": 58,
-   "Elisabeth": 34,
+   "Elisabeth": 33,
    "Cordelières": 20,
    "Dunois": 20,
-   "Poterne des Peupliers": 20,
+   "Poterne des Peupliers": 19,
    "Georges Carpentier": 17,
    "Moureu - Baudricourt": 15
   },
@@ -225,5 +225,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-13 00:01:16"
+ "last_run": "2026-12-13 00:02:25"
 }
