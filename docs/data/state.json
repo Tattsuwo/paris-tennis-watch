@@ -84,8 +84,8 @@
    "Elisabeth": 26,
    "Moureu - Baudricourt": 17,
    "Cordelières": 7,
-   "Poterne des Peupliers": 4,
-   "Georges Carpentier": 3
+   "Georges Carpentier": 3,
+   "Poterne des Peupliers": 3
   }
  },
  "horaires_ts": "2026-12-13 12:02:24",
@@ -224,5 +224,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-13 12:06:24"
+ "last_run": "2026-12-13 12:08:26"
 }
