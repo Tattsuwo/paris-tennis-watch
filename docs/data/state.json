@@ -16,7 +16,6 @@
   "Samedi 26 décembre"
  ],
  "sentinel_days": [
-  "Dimanche 13 décembre",
   "Lundi 14 décembre",
   "Mardi 15 décembre",
   "Mercredi 16 décembre",
@@ -63,7 +62,7 @@
   "Vendredi 25 décembre": {},
   "Samedi 26 décembre": {
    "Rigoulot - La Plaine": 61,
-   "Elisabeth": 58,
+   "Elisabeth": 57,
    "Dunois": 24,
    "Georges Carpentier": 23,
    "Moureu - Baudricourt": 22,
@@ -225,5 +224,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-13 07:58:24"
+ "last_run": "2026-12-13 08:01:11"
 }
