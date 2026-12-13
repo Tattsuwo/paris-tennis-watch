@@ -63,7 +63,7 @@
   "Vendredi 25 décembre": {},
   "Samedi 26 décembre": {
    "Rigoulot - La Plaine": 61,
-   "Elisabeth": 59,
+   "Elisabeth": 58,
    "Dunois": 24,
    "Georges Carpentier": 23,
    "Moureu - Baudricourt": 22,
@@ -225,5 +225,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-13 07:32:24"
+ "last_run": "2026-12-13 07:34:23"
 }
