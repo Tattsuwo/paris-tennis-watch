@@ -16,7 +16,6 @@
   "Dimanche 27 décembre"
  ],
  "sentinel_days": [
-  "Lundi 14 décembre",
   "Mardi 15 décembre",
   "Mercredi 16 décembre",
   "Jeudi 17 décembre",
@@ -230,5 +229,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-14 20:58:26"
+ "last_run": "2026-12-14 21:01:18"
 }
