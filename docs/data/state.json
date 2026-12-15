@@ -53,7 +53,7 @@
    "Poterne des Peupliers": 13
   },
   "Dimanche 27 décembre": {
-   "Rigoulot - La Plaine": 54,
+   "Rigoulot - La Plaine": 53,
    "Elisabeth": 26,
    "Dunois": 20,
    "Cordelières": 19,
@@ -87,7 +87,7 @@
    "Cordelières": 5
   }
  },
- "horaires_ts": "2026-12-15 19:44:24",
+ "horaires_ts": "2026-12-15 19:54:28",
  "remplissage": {
   "Lundi 07 décembre": {
    "ouverture": "2026-11-23 02:32:21",
@@ -233,5 +233,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-15 19:52:40"
+ "last_run": "2026-12-15 19:54:28"
 }
