@@ -1,6 +1,5 @@
 {
  "dates": [
-  "Mardi 15 décembre",
   "Mercredi 16 décembre",
   "Jeudi 17 décembre",
   "Vendredi 18 décembre",
@@ -13,7 +12,8 @@
   "Vendredi 25 décembre",
   "Samedi 26 décembre",
   "Dimanche 27 décembre",
-  "Lundi 28 décembre"
+  "Lundi 28 décembre",
+  "Mardi 29 décembre"
  ],
  "sentinel_days": [
   "Mercredi 16 décembre",
@@ -41,7 +41,6 @@
   "Elisabeth": "14e"
  },
  "centres": {
-  "Vendredi 25 décembre": {},
   "Samedi 26 décembre": {
    "Rigoulot - La Plaine": 59,
    "Elisabeth": 54,
@@ -82,7 +81,7 @@
    "Rigoulot - La Plaine": 44,
    "Dunois": 25,
    "Elisabeth": 21,
-   "Moureu - Baudricourt": 8,
+   "Moureu - Baudricourt": 9,
    "Cordelières": 4
   }
  },
@@ -232,5 +231,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-15 23:58:25"
+ "last_run": "2026-12-16 00:01:22"
 }
