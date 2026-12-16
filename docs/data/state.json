@@ -76,7 +76,7 @@
    "Dunois": 26,
    "Cordelières": 24,
    "Georges Carpentier": 23,
-   "Poterne des Peupliers": 22
+   "Poterne des Peupliers": 21
   },
   "Mercredi 30 décembre": {
    "Rigoulot - La Plaine": 82,
@@ -95,7 +95,7 @@
    "Cordelières": 4
   }
  },
- "horaires_ts": "2026-12-16 08:42:27",
+ "horaires_ts": "2026-12-16 08:52:36",
  "remplissage": {
   "Lundi 07 décembre": {
    "ouverture": "2026-11-23 02:32:21",
@@ -254,5 +254,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-16 08:50:45"
+ "last_run": "2026-12-16 08:52:36"
 }
