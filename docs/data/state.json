@@ -90,7 +90,7 @@
    "Rigoulot - La Plaine": 42,
    "Dunois": 25,
    "Elisabeth": 20,
-   "Moureu - Baudricourt": 9,
+   "Moureu - Baudricourt": 8,
    "Cordelières": 4,
    "Poterne des Peupliers": 1
   }
@@ -254,5 +254,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-16 22:58:26"
+ "last_run": "2026-12-16 23:01:17"
 }
