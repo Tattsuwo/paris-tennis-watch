@@ -18085,3 +18085,4 @@ timestamp,statut,nb_jours,dernier_jour,detail
 2026-12-17 12:20:45,ok,14,Jeudi 31 décembre,
 2026-12-17 12:22:29,ok,14,Jeudi 31 décembre,
 2026-12-17 12:24:30,erreur,,,500 Server Error: Internal Server Error for url: https://tennispadel.paris.fr/tennispadel/jsp/site/ErrorPagePortal.jsp?page=paristennis&sport=1
+2026-12-17 12:26:29,erreur,,,404 Client Error: Not Found for url: https://tennispadel.paris.fr/tennispadel/jsp/site/Portal.jsp?page=paristennis&sport=1
