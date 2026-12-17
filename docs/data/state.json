@@ -79,7 +79,7 @@
   },
   "Jeudi 31 décembre": {
    "Elisabeth": 44,
-   "Rigoulot - La Plaine": 44,
+   "Rigoulot - La Plaine": 43,
    "Moureu - Baudricourt": 15,
    "Cordelières": 14,
    "Georges Carpentier": 14,
@@ -258,5 +258,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-17 22:20:48"
+ "last_run": "2026-12-17 22:22:26"
 }
