@@ -43,7 +43,7 @@
  "centres": {
   "Lundi 28 décembre": {
    "Rigoulot - La Plaine": 75,
-   "Elisabeth": 64,
+   "Elisabeth": 63,
    "Moureu - Baudricourt": 32,
    "Dunois": 28,
    "Cordelières": 22,
@@ -239,5 +239,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-18 09:42:35"
+ "last_run": "2026-12-18 09:44:29"
 }
