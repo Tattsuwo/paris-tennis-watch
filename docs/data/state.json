@@ -1,6 +1,5 @@
 {
  "dates": [
-  "Vendredi 18 décembre",
   "Samedi 19 décembre",
   "Dimanche 20 décembre",
   "Lundi 21 décembre",
@@ -13,7 +12,8 @@
   "Lundi 28 décembre",
   "Mardi 29 décembre",
   "Mercredi 30 décembre",
-  "Jeudi 31 décembre"
+  "Jeudi 31 décembre",
+  "Vendredi 01 janvier"
  ],
  "sentinel_days": [
   "Samedi 19 décembre",
@@ -27,9 +27,10 @@
   "Lundi 28 décembre",
   "Mardi 29 décembre",
   "Mercredi 30 décembre",
-  "Jeudi 31 décembre"
+  "Jeudi 31 décembre",
+  "Samedi 02 janvier"
  ],
- "dernier_jour_ouvert": "Jeudi 31 décembre",
+ "dernier_jour_ouvert": "Samedi 02 janvier",
  "arr": {
   "Dunois": "13e",
   "Moureu - Baudricourt": "13e",
@@ -40,15 +41,6 @@
   "Elisabeth": "14e"
  },
  "centres": {
-  "Lundi 28 décembre": {
-   "Rigoulot - La Plaine": 75,
-   "Elisabeth": 63,
-   "Moureu - Baudricourt": 31,
-   "Dunois": 28,
-   "Cordelières": 23,
-   "Poterne des Peupliers": 22,
-   "Georges Carpentier": 20
-  },
   "Mardi 29 décembre": {
    "Rigoulot - La Plaine": 79,
    "Elisabeth": 62,
@@ -75,9 +67,11 @@
    "Georges Carpentier": 14,
    "Dunois": 13,
    "Poterne des Peupliers": 13
-  }
+  },
+  "Vendredi 01 janvier": {},
+  "Samedi 02 janvier": {}
  },
- "horaires_ts": "2026-12-18 23:54:31",
+ "horaires_ts": "2026-12-19 00:01:25",
  "remplissage": {
   "Lundi 07 décembre": {
    "ouverture": "2026-11-23 02:32:21",
@@ -180,19 +174,14 @@
   "Jeudi 31 décembre": {
    "ouverture": "2026-12-17 02:34:27",
    "n0": 159
+  },
+  "Samedi 02 janvier": {
+   "ouverture": "2026-12-19 00:01:25",
+   "n0": 0
   }
  },
- "max_jour": "2026-12-31",
+ "max_jour": "2027-01-02",
  "ouv_centres": {
-  "Lundi 28 décembre": {
-   "Moureu - Baudricourt": "2026-12-14 02:34:27",
-   "Dunois": "2026-12-14 02:34:27",
-   "Poterne des Peupliers": "2026-12-14 02:34:27",
-   "Cordelières": "2026-12-14 02:34:27",
-   "Georges Carpentier": "2026-12-14 02:34:27",
-   "Elisabeth": "2026-12-14 02:34:27",
-   "Rigoulot - La Plaine": "2026-12-14 02:34:27"
-  },
   "Mardi 29 décembre": {
    "Moureu - Baudricourt": "2026-12-15 02:34:27",
    "Dunois": "2026-12-15 02:34:27",
@@ -219,8 +208,9 @@
    "Dunois": "2026-12-17 02:34:27",
    "Elisabeth": "2026-12-17 02:34:27",
    "Rigoulot - La Plaine": "2026-12-17 02:34:27"
-  }
+  },
+  "Samedi 02 janvier": {}
  },
  "alertes_libres": [],
- "last_run": "2026-12-18 23:58:29"
+ "last_run": "2026-12-19 00:01:25"
 }
