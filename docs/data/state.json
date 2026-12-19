@@ -70,7 +70,7 @@
   "Vendredi 01 janvier": {},
   "Samedi 02 janvier": {}
  },
- "horaires_ts": "2026-12-19 22:54:29",
+ "horaires_ts": "2026-12-19 23:04:30",
  "remplissage": {
   "Lundi 07 décembre": {
    "ouverture": "2026-11-23 02:32:21",
@@ -211,5 +211,5 @@
   "Samedi 02 janvier": {}
  },
  "alertes_libres": [],
- "last_run": "2026-12-19 23:02:29"
+ "last_run": "2026-12-19 23:04:30"
 }
