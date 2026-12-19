@@ -1,6 +1,5 @@
 {
  "dates": [
-  "Samedi 19 décembre",
   "Dimanche 20 décembre",
   "Lundi 21 décembre",
   "Mardi 22 décembre",
@@ -13,7 +12,8 @@
   "Mardi 29 décembre",
   "Mercredi 30 décembre",
   "Jeudi 31 décembre",
-  "Vendredi 01 janvier"
+  "Vendredi 01 janvier",
+  "Samedi 02 janvier"
  ],
  "sentinel_days": [
   "Dimanche 20 décembre",
@@ -27,9 +27,10 @@
   "Mardi 29 décembre",
   "Mercredi 30 décembre",
   "Jeudi 31 décembre",
-  "Samedi 02 janvier"
+  "Samedi 02 janvier",
+  "Dimanche 03 janvier"
  ],
- "dernier_jour_ouvert": "Samedi 02 janvier",
+ "dernier_jour_ouvert": "Dimanche 03 janvier",
  "arr": {
   "Dunois": "13e",
   "Moureu - Baudricourt": "13e",
@@ -40,15 +41,6 @@
   "Elisabeth": "14e"
  },
  "centres": {
-  "Mardi 29 décembre": {
-   "Rigoulot - La Plaine": 79,
-   "Elisabeth": 61,
-   "Moureu - Baudricourt": 27,
-   "Dunois": 26,
-   "Cordelières": 24,
-   "Poterne des Peupliers": 21,
-   "Georges Carpentier": 20
-  },
   "Mercredi 30 décembre": {
    "Rigoulot - La Plaine": 78,
    "Elisabeth": 56,
@@ -68,9 +60,10 @@
    "Poterne des Peupliers": 13
   },
   "Vendredi 01 janvier": {},
-  "Samedi 02 janvier": {}
+  "Samedi 02 janvier": {},
+  "Dimanche 03 janvier": {}
  },
- "horaires_ts": "2026-12-19 23:54:31",
+ "horaires_ts": "2026-12-20 00:01:18",
  "remplissage": {
   "Lundi 07 décembre": {
    "ouverture": "2026-11-23 02:32:21",
@@ -177,19 +170,14 @@
   "Samedi 02 janvier": {
    "ouverture": "2026-12-19 00:01:25",
    "n0": 0
+  },
+  "Dimanche 03 janvier": {
+   "ouverture": "2026-12-20 00:01:18",
+   "n0": 0
   }
  },
- "max_jour": "2027-01-02",
+ "max_jour": "2027-01-03",
  "ouv_centres": {
-  "Mardi 29 décembre": {
-   "Moureu - Baudricourt": "2026-12-15 02:34:27",
-   "Dunois": "2026-12-15 02:34:27",
-   "Poterne des Peupliers": "2026-12-15 02:34:27",
-   "Cordelières": "2026-12-15 02:34:27",
-   "Georges Carpentier": "2026-12-15 02:34:27",
-   "Elisabeth": "2026-12-15 02:34:27",
-   "Rigoulot - La Plaine": "2026-12-15 02:34:27"
-  },
   "Mercredi 30 décembre": {
    "Poterne des Peupliers": "2026-12-16 02:34:25",
    "Georges Carpentier": "2026-12-16 02:34:25",
@@ -208,8 +196,9 @@
    "Elisabeth": "2026-12-17 02:34:27",
    "Rigoulot - La Plaine": "2026-12-17 02:34:27"
   },
-  "Samedi 02 janvier": {}
+  "Samedi 02 janvier": {},
+  "Dimanche 03 janvier": {}
  },
  "alertes_libres": [],
- "last_run": "2026-12-19 23:58:45"
+ "last_run": "2026-12-20 00:01:18"
 }
