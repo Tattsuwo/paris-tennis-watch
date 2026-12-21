@@ -44,9 +44,9 @@
   "Jeudi 31 décembre": {
    "Elisabeth": 43,
    "Rigoulot - La Plaine": 43,
-   "Moureu - Baudricourt": 15,
    "Cordelières": 14,
    "Georges Carpentier": 14,
+   "Moureu - Baudricourt": 14,
    "Dunois": 13,
    "Poterne des Peupliers": 12
   },
@@ -188,5 +188,5 @@
   "Lundi 04 janvier": {}
  },
  "alertes_libres": [],
- "last_run": "2026-12-21 20:52:32"
+ "last_run": "2026-12-21 20:54:51"
 }
