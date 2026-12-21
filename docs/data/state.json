@@ -27,9 +27,10 @@
   "Mercredi 30 décembre",
   "Jeudi 31 décembre",
   "Samedi 02 janvier",
-  "Dimanche 03 janvier"
+  "Dimanche 03 janvier",
+  "Lundi 04 janvier"
  ],
- "dernier_jour_ouvert": "Dimanche 03 janvier",
+ "dernier_jour_ouvert": "Lundi 04 janvier",
  "arr": {
   "Dunois": "13e",
   "Moureu - Baudricourt": "13e",
@@ -51,9 +52,10 @@
   },
   "Vendredi 01 janvier": {},
   "Samedi 02 janvier": {},
-  "Dimanche 03 janvier": {}
+  "Dimanche 03 janvier": {},
+  "Lundi 04 janvier": {}
  },
- "horaires_ts": "2026-12-21 02:26:33",
+ "horaires_ts": "2026-12-21 02:34:29",
  "remplissage": {
   "Lundi 07 décembre": {
    "ouverture": "2026-11-23 02:32:21",
@@ -164,9 +166,13 @@
   "Dimanche 03 janvier": {
    "ouverture": "2026-12-20 00:01:18",
    "n0": 0
+  },
+  "Lundi 04 janvier": {
+   "ouverture": "2026-12-21 02:34:29",
+   "n0": 0
   }
  },
- "max_jour": "2027-01-03",
+ "max_jour": "2027-01-04",
  "ouv_centres": {
   "Jeudi 31 décembre": {
    "Moureu - Baudricourt": "2026-12-17 02:34:27",
@@ -178,8 +184,9 @@
    "Rigoulot - La Plaine": "2026-12-17 02:34:27"
   },
   "Samedi 02 janvier": {},
-  "Dimanche 03 janvier": {}
+  "Dimanche 03 janvier": {},
+  "Lundi 04 janvier": {}
  },
  "alertes_libres": [],
- "last_run": "2026-12-21 02:28:32"
+ "last_run": "2026-12-21 02:34:29"
 }
