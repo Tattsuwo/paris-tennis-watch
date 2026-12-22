@@ -1,6 +1,5 @@
 {
  "dates": [
-  "Mardi 22 décembre",
   "Mercredi 23 décembre",
   "Jeudi 24 décembre",
   "Vendredi 25 décembre",
@@ -13,7 +12,8 @@
   "Vendredi 01 janvier",
   "Samedi 02 janvier",
   "Dimanche 03 janvier",
-  "Lundi 04 janvier"
+  "Lundi 04 janvier",
+  "Mardi 05 janvier"
  ],
  "sentinel_days": [
   "Mercredi 23 décembre",
@@ -40,7 +40,6 @@
   "Elisabeth": "14e"
  },
  "centres": {
-  "Vendredi 01 janvier": {},
   "Samedi 02 janvier": {},
   "Dimanche 03 janvier": {},
   "Lundi 04 janvier": {},
@@ -175,5 +174,5 @@
   "Mardi 05 janvier": {}
  },
  "alertes_libres": [],
- "last_run": "2026-12-22 23:58:35"
+ "last_run": "2026-12-23 00:01:30"
 }
