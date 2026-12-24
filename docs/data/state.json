@@ -42,7 +42,7 @@
  },
  "centres": {
   "Dimanche 03 janvier": {
-   "Rigoulot - La Plaine": 55,
+   "Rigoulot - La Plaine": 54,
    "Elisabeth": 25,
    "Cordelières": 20,
    "Dunois": 18,
@@ -87,7 +87,7 @@
    "Cordelières": 9
   }
  },
- "horaires_ts": "2026-12-24 07:04:31",
+ "horaires_ts": "2026-12-24 07:14:39",
  "remplissage": {
   "Lundi 07 décembre": {
    "ouverture": "2026-11-23 02:32:21",
@@ -265,5 +265,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-24 07:12:34"
+ "last_run": "2026-12-24 07:14:39"
 }
