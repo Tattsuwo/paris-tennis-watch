@@ -2079,3 +2079,11 @@ timestamp,type,date_jeu,centre,arrondissement,avant,apres,creneau
 2026-12-24 00:06:32,liberation,Mardi 29 décembre,Poterne des Peupliers,13e,,,12:00 (court 1)
 2026-12-24 00:46:28,liberation,Samedi 26 décembre,Elisabeth,14e,,,08:00 (court 2)
 2026-12-24 01:26:55,liberation,Lundi 28 décembre,Poterne des Peupliers,13e,,,17:00 (court 1)
+2026-12-24 02:34:29,nouveau_jour,Jeudi 07 janvier,Moureu - Baudricourt,13e,0,33,
+2026-12-24 02:34:29,nouveau_jour,Jeudi 07 janvier,Dunois,13e,0,26,
+2026-12-24 02:34:29,nouveau_jour,Jeudi 07 janvier,Poterne des Peupliers,13e,0,21,
+2026-12-24 02:34:29,nouveau_jour,Jeudi 07 janvier,Georges Carpentier,13e,0,20,
+2026-12-24 02:34:29,nouveau_jour,Jeudi 07 janvier,Cordelières,13e,0,9,
+2026-12-24 02:34:29,nouveau_jour,Jeudi 07 janvier,Elisabeth,14e,0,47,
+2026-12-24 02:34:29,nouveau_jour,Jeudi 07 janvier,Rigoulot - La Plaine,15e,0,84,
+2026-12-24 02:34:29,liberation,Dimanche 27 décembre,Poterne des Peupliers,13e,,,13:00 (court 1)
