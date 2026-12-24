@@ -16,7 +16,6 @@
   "Mercredi 06 janvier"
  ],
  "sentinel_days": [
-  "Jeudi 24 décembre",
   "Samedi 26 décembre",
   "Dimanche 27 décembre",
   "Lundi 28 décembre",
@@ -265,5 +264,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-24 13:58:46"
+ "last_run": "2026-12-24 14:01:22"
 }
