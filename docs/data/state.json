@@ -41,7 +41,7 @@
  },
  "centres": {
   "Dimanche 03 janvier": {
-   "Rigoulot - La Plaine": 56,
+   "Rigoulot - La Plaine": 55,
    "Elisabeth": 25,
    "Cordelières": 20,
    "Dunois": 18,
@@ -242,5 +242,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-24 01:10:54"
+ "last_run": "2026-12-24 01:12:37"
 }
