@@ -1,6 +1,5 @@
 {
  "dates": [
-  "Jeudi 24 décembre",
   "Vendredi 25 décembre",
   "Samedi 26 décembre",
   "Dimanche 27 décembre",
@@ -13,7 +12,8 @@
   "Dimanche 03 janvier",
   "Lundi 04 janvier",
   "Mardi 05 janvier",
-  "Mercredi 06 janvier"
+  "Mercredi 06 janvier",
+  "Jeudi 07 janvier"
  ],
  "sentinel_days": [
   "Samedi 26 décembre",
@@ -40,15 +40,6 @@
   "Elisabeth": "14e"
  },
  "centres": {
-  "Dimanche 03 janvier": {
-   "Rigoulot - La Plaine": 54,
-   "Elisabeth": 25,
-   "Cordelières": 20,
-   "Dunois": 18,
-   "Georges Carpentier": 14,
-   "Moureu - Baudricourt": 11,
-   "Poterne des Peupliers": 6
-  },
   "Lundi 04 janvier": {
    "Rigoulot - La Plaine": 70,
    "Elisabeth": 48,
@@ -217,15 +208,6 @@
  },
  "max_jour": "2027-01-07",
  "ouv_centres": {
-  "Dimanche 03 janvier": {
-   "Cordelières": "2026-12-23 13:56:32",
-   "Dunois": "2026-12-23 13:56:32",
-   "Georges Carpentier": "2026-12-23 13:56:32",
-   "Moureu - Baudricourt": "2026-12-23 13:56:32",
-   "Poterne des Peupliers": "2026-12-23 13:56:32",
-   "Elisabeth": "2026-12-23 13:56:32",
-   "Rigoulot - La Plaine": "2026-12-23 13:56:32"
-  },
   "Lundi 04 janvier": {
    "Dunois": "2026-12-23 13:56:32",
    "Moureu - Baudricourt": "2026-12-23 13:56:32",
@@ -264,5 +246,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-24 23:58:34"
+ "last_run": "2026-12-25 00:01:28"
 }
