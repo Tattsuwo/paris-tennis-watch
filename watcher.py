@@ -13,7 +13,7 @@ Fichiers écrits dans docs/data/ (heure de Paris) :
   state.json    état du passage précédent
 """
 import csv, html, json, os, re, sys, time
-from datetime import datetime
+from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 import requests
@@ -206,6 +206,27 @@ def centres_for(date_label):
     return res
 
 
+LOG_JOURS = int(os.environ.get("LOG_JOURS", "30"))   # log.csv : on garde les 30 derniers jours
+
+
+def purger(path, jours):
+    """Supprime les lignes plus vieilles que `jours` (le fichier n'est réécrit que si besoin)."""
+    if not os.path.exists(path):
+        return
+    limite = (datetime.now(TZ) - timedelta(days=jours)).strftime("%Y-%m-%d %H:%M:%S")
+    with open(path, encoding="utf-8") as f:
+        header = f.readline()
+        first = f.readline()
+        if not first or first[:19] >= limite:
+            return
+        rest = [l for l in f if l[:19] >= limite]
+    if first[:19] >= limite:
+        rest.insert(0, first)
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        f.write(header)
+        f.writelines(rest)
+
+
 def append(path, header, row):
     if os.path.exists(path):  # ancien format -> archivé
         with open(path, encoding="utf-8") as f:
@@ -364,11 +385,12 @@ def main():
         due = not last_h or (datetime.now(TZ) - datetime.strptime(last_h, "%Y-%m-%d %H:%M:%S")
                              .replace(tzinfo=TZ)).total_seconds() >= HORAIRES_EVERY_MIN * 60 - 30
         if due or opened:
-            old = {}
+            old, old_maj = {}, ""
             if os.path.exists(HORAIRES):
                 try:
                     with open(HORAIRES, encoding="utf-8") as f:
-                        old = json.load(f).get("centres", {})
+                        o = json.load(f)
+                    old, old_maj = o.get("centres", {}), o.get("maj", "")
                 except ValueError:
                     old = {}
             hor = {"maj": now, "intervalle_min": HORAIRES_EVERY_MIN, "centres": {}}
@@ -377,12 +399,23 @@ def main():
                 name, _, slots = (s_name, s_days, s_detail) if cid == SENTINEL_ID else centre_page(cid)
                 arr = arr_of.get(name, "?")
                 hor["centres"][name] = {"arrondissement": arr, "id": cid, "jours": slots}
-                # créneau libéré = horaire présent maintenant mais absent au relevé précédent
-                old_days = old.get(name, {}).get("jours", {})
+                # créneau libéré = horaire présent maintenant mais absent au relevé précédent.
+                # Attention : la page d'un centre n'affiche pas les jours COMPLETS. Un jour absent
+                # au relevé précédent alors qu'il était déjà réservable = jour complet = aucun
+                # créneau libre avant (et non « jour inconnu »).
+                if name not in old:
+                    continue                      # centre jamais relevé : pas de point de comparaison
+                old_days = old[name].get("jours", {})
                 for d, lst in slots.items():
-                    if d not in old_days or d in opened:
-                        continue
-                    before = {tuple(x) for x in old_days[d]}
+                    if d in opened:
+                        continue                  # jour qui vient d'ouvrir : ce n'est pas une annulation
+                    dd = date_of(d)
+                    if not dd or not max_vu or dd > max_vu:
+                        continue                  # jour pas encore réservable au relevé précédent
+                    oc = state["ouv_centres"].get(d)
+                    if oc is not None and (name not in oc or oc[name] > old_maj):
+                        continue                  # ce centre a ouvert ce jour après le relevé précédent
+                    before = {tuple(x) for x in old_days.get(d, [])}
                     for t, court in lst:
                         if (t, court) not in before:
                             append(EVENTS, H_EVENTS, [now, "liberation", d, name, arr, "", "",
@@ -430,6 +463,8 @@ def main():
                                + " - touche la notification pour réserver",
                                click=f"{BASE}?page=centre-sportif&id={cid}" if cid else None)
                 state["alertes_libres"] = [h(k) for k in current]
+
+        purger(LOG, LOG_JOURS)
 
         with open(STATE, "w", encoding="utf-8") as f:
             json.dump({"dates": dates, "sentinel_days": s_list, "dernier_jour_ouvert": s_list[-1] if s_list else "",
