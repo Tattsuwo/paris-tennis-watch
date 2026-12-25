@@ -82,12 +82,12 @@
    "Elisabeth": 48,
    "Moureu - Baudricourt": 37,
    "Dunois": 28,
-   "Poterne des Peupliers": 21,
+   "Poterne des Peupliers": 20,
    "Georges Carpentier": 16,
    "Cordelières": 10
   }
  },
- "horaires_ts": "2026-12-25 03:14:48",
+ "horaires_ts": "2026-12-25 03:24:43",
  "remplissage": {
   "Lundi 07 décembre": {
    "ouverture": "2026-11-23 02:32:21",
@@ -269,5 +269,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-25 03:22:39"
+ "last_run": "2026-12-25 03:24:43"
 }
