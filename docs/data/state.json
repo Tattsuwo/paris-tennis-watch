@@ -78,7 +78,7 @@
    "Cordelières": 9
   },
   "Vendredi 08 janvier": {
-   "Rigoulot - La Plaine": 86,
+   "Rigoulot - La Plaine": 85,
    "Elisabeth": 48,
    "Moureu - Baudricourt": 37,
    "Dunois": 28,
@@ -269,5 +269,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-25 06:56:32"
+ "last_run": "2026-12-25 06:58:30"
 }
