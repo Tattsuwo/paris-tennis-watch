@@ -18,6 +18,7 @@
   .week td { padding:2px 4px; border:0; white-space:nowrap; }
   .week td.h { font-weight:600; color:var(--accent); font-variant-numeric:tabular-nums; }
   .week td.f { color:var(--muted); text-align:right; }
+  .week td.x { color:var(--muted); font-size:11px; white-space:normal; }
   .week tr.today td { background:var(--bg); }
   .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; margin-bottom:16px; }
   .kpis .card { margin:0; }
@@ -74,7 +75,7 @@
   <div class="sub" id="lastRun">Chargement…</div>
 
   <div class="kpis">
-    <div class="card week"><div class="label">Heure d'ouverture par jour <span title="heure vue par le bot, à environ 2 min près">ⓘ</span></div><div id="openWeek"></div></div>
+    <div class="card week"><div class="label">Heure d'ouverture par jour <span class="hint">· heure vue par le bot · 4/5 = 4 ouvertures sur 5 à cette heure</span></div><div id="openWeek"></div></div>
     <div class="card"><div class="label">Dernier jour ouvert</div><div class="value" id="kLastDay">–</div><div class="hint" id="kLastDayHint"></div></div>
     <div class="card"><div class="label">Délai typique d'une annulation</div><div class="value" id="kCancel">–</div><div class="hint" id="kCancelHint"></div></div>
   </div>
@@ -210,15 +211,22 @@ function esc(s) { return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&l
       const list = Object.keys(byTs).map(ts => ({ timestamp: ts, n: byTs[ts].length }));
       const multi = list.filter(x => x.n > 1).length;
       const cls = j === todayName ? ' class="today"' : "";
-      if (!list.length) return `<tr${cls}><td>${j.slice(0, 3)}.</td><td class="hint">–</td><td class="f"></td></tr>`;
+      if (!list.length) return `<tr${cls}><td>${j.slice(0, 3)}.</td><td class="hint">–</td><td class="f"></td><td class="x"></td></tr>`;
       const groups = groupTimes(list), best = groups.filter(g => g.length === groups[0].length);
       const heure = best.map(g => fmtHM(median(g))).join(" / ");
       let detail = `${groups[0].length} ouverture(s) sur ${list.length}`;
       if (best.length > 1) detail += " · égalité";
       else if (groups.length > 1) detail += " · aussi " + groups.slice(1, 3).map(x => `${fmtHM(median(x))} (${x.length}×)`).join(", ");
       if (multi) detail += ` · ${multi}× plusieurs jours d'un coup`;
-      const mark = (best.length > 1 || groups.length > 1) ? " *" : "";
-      return `<tr${cls} title="${esc(j + " : " + detail)}"><td>${j.slice(0, 3)}.</td><td class="h">${heure}</td><td class="f">${groups[0].length}/${list.length}${mark}</td></tr>`;
+      // exceptions affichées en clair : date, heure, et nombre de jours si ouverture groupée
+      const normal = new Set(best.flat());
+      let mins = list.map(x => toMin(x.timestamp));
+      const wrap = mins.length && Math.max(...mins) - Math.min(...mins) > 720;
+      const exc = list.filter(x => { let m = toMin(x.timestamp); if (wrap && m < 720) m += 1440; return !normal.has(m); })
+        .sort((a, b) => b.timestamp.localeCompare(a.timestamp))
+        .map(x => `${x.timestamp.slice(8, 10)}/${x.timestamp.slice(5, 7)} à ${x.timestamp.slice(11, 16)}` + (x.n > 1 ? ` (${x.n} jours)` : ""));
+      const excTxt = exc.length ? "sauf " + exc.slice(0, 2).join(", ") + (exc.length > 2 ? "…" : "") : "";
+      return `<tr${cls} title="${esc(j + " : " + detail)}"><td>${j.slice(0, 3)}.</td><td class="h">${heure}</td><td class="f">${groups[0].length}/${list.length}</td><td class="x">${esc(excTxt)}</td></tr>`;
     }).join("") + "</table>";
   document.getElementById("opensHint").textContent = opens.length ? `· ${opens.length} ouverture(s)` : "";
 
