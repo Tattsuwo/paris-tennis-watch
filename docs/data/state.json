@@ -53,7 +53,7 @@
   "Jeudi 07 janvier": {
    "Rigoulot - La Plaine": 72,
    "Elisabeth": 43,
-   "Moureu - Baudricourt": 28,
+   "Moureu - Baudricourt": 27,
    "Dunois": 26,
    "Georges Carpentier": 17,
    "Poterne des Peupliers": 17,
@@ -87,7 +87,7 @@
    "Poterne des Peupliers": 4
   }
  },
- "horaires_ts": "2026-12-27 19:42:35",
+ "horaires_ts": "2026-12-27 19:52:30",
  "remplissage": {
   "Lundi 07 décembre": {
    "ouverture": "2026-11-23 02:32:21",
@@ -277,5 +277,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-27 19:50:48"
+ "last_run": "2026-12-27 19:52:30"
 }
