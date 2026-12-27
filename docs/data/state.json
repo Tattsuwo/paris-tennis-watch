@@ -53,7 +53,7 @@
   "Jeudi 07 janvier": {
    "Rigoulot - La Plaine": 72,
    "Elisabeth": 45,
-   "Moureu - Baudricourt": 29,
+   "Moureu - Baudricourt": 28,
    "Dunois": 26,
    "Georges Carpentier": 17,
    "Poterne des Peupliers": 17,
@@ -277,5 +277,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-27 18:08:34"
+ "last_run": "2026-12-27 18:10:48"
 }
