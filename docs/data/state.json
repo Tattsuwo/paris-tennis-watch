@@ -70,7 +70,7 @@
   },
   "Dimanche 10 janvier": {
    "Elisabeth": 27,
-   "Rigoulot - La Plaine": 25,
+   "Rigoulot - La Plaine": 24,
    "Cordelières": 20,
    "Dunois": 10,
    "Georges Carpentier": 10,
@@ -78,7 +78,7 @@
    "Poterne des Peupliers": 4
   }
  },
- "horaires_ts": "2026-12-28 00:22:47",
+ "horaires_ts": "2026-12-28 00:32:33",
  "remplissage": {
   "Lundi 07 décembre": {
    "ouverture": "2026-11-23 02:32:21",
@@ -259,5 +259,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-28 00:31:10"
+ "last_run": "2026-12-28 00:32:33"
 }
