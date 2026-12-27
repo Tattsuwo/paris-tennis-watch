@@ -79,7 +79,7 @@
    "Georges Carpentier": 6
   },
   "Dimanche 10 janvier": {
-   "Elisabeth": 30,
+   "Elisabeth": 29,
    "Rigoulot - La Plaine": 29,
    "Cordelières": 20,
    "Dunois": 10,
@@ -278,5 +278,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-27 12:06:37"
+ "last_run": "2026-12-27 12:08:29"
 }
