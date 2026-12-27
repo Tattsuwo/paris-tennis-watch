@@ -62,7 +62,7 @@
   },
   "Vendredi 08 janvier": {
    "Rigoulot - La Plaine": 71,
-   "Elisabeth": 36,
+   "Elisabeth": 37,
    "Moureu - Baudricourt": 31,
    "Dunois": 28,
    "Poterne des Peupliers": 18,
@@ -278,5 +278,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-27 05:38:32"
+ "last_run": "2026-12-27 05:40:52"
 }
