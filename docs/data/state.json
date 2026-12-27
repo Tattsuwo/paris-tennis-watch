@@ -71,7 +71,7 @@
   },
   "Samedi 09 janvier": {
    "Rigoulot - La Plaine": 56,
-   "Elisabeth": 47,
+   "Elisabeth": 46,
    "Dunois": 24,
    "Cordelières": 17,
    "Moureu - Baudricourt": 17,
@@ -278,5 +278,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-27 01:02:32"
+ "last_run": "2026-12-27 01:04:46"
 }
