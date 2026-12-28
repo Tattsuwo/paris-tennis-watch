@@ -72,7 +72,7 @@
   "Dimanche 10 janvier": {
    "Elisabeth": 23,
    "Cordelières": 17,
-   "Rigoulot - La Plaine": 16,
+   "Rigoulot - La Plaine": 15,
    "Dunois": 10,
    "Georges Carpentier": 7,
    "Moureu - Baudricourt": 7,
@@ -282,5 +282,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-28 10:58:34"
+ "last_run": "2026-12-28 11:01:26"
 }
