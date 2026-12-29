@@ -72,8 +72,8 @@
   "Lundi 11 janvier": {
    "Rigoulot - La Plaine": 70,
    "Elisabeth": 55,
-   "Moureu - Baudricourt": 29,
    "Dunois": 28,
+   "Moureu - Baudricourt": 28,
    "Poterne des Peupliers": 19,
    "Georges Carpentier": 17,
    "Cordelières": 8
@@ -286,5 +286,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-29 17:56:31"
+ "last_run": "2026-12-29 17:58:30"
 }
