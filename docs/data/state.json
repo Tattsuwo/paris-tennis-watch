@@ -44,7 +44,7 @@
  "centres": {
   "Vendredi 08 janvier": {
    "Rigoulot - La Plaine": 70,
-   "Elisabeth": 34,
+   "Elisabeth": 33,
    "Dunois": 28,
    "Moureu - Baudricourt": 28,
    "Georges Carpentier": 14,
@@ -286,5 +286,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-29 17:18:32"
+ "last_run": "2026-12-29 17:21:00"
 }
