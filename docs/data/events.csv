@@ -2307,3 +2307,13 @@ timestamp,type,date_jeu,centre,arrondissement,avant,apres,creneau
 2026-12-29 01:36:34,liberation,Mardi 29 décembre,Moureu - Baudricourt,13e,,,16:00 (court 3)
 2026-12-29 01:46:33,liberation,Mercredi 30 décembre,Elisabeth,14e,,,13:00 (court 9)
 2026-12-29 02:03:51,liberation,Dimanche 03 janvier,Rigoulot - La Plaine,15e,,,17:00 (court 2)
+2026-12-29 02:34:30,nouveau_jour,Mardi 12 janvier,Dunois,13e,0,26,
+2026-12-29 02:34:30,nouveau_jour,Mardi 12 janvier,Georges Carpentier,13e,0,24,
+2026-12-29 02:34:30,nouveau_jour,Mardi 12 janvier,Moureu - Baudricourt,13e,0,22,
+2026-12-29 02:34:30,nouveau_jour,Mardi 12 janvier,Poterne des Peupliers,13e,0,21,
+2026-12-29 02:34:30,nouveau_jour,Mardi 12 janvier,Cordelières,13e,0,12,
+2026-12-29 02:34:30,nouveau_jour,Mardi 12 janvier,Elisabeth,14e,0,51,
+2026-12-29 02:34:30,nouveau_jour,Mardi 12 janvier,Rigoulot - La Plaine,15e,0,85,
+2026-12-29 02:34:30,liberation,Dimanche 03 janvier,Georges Carpentier,13e,,,15:00 (court 1)
+2026-12-29 02:34:30,liberation,Jeudi 07 janvier,Georges Carpentier,13e,,,17:00 (court 1)
+2026-12-29 02:34:30,liberation,Dimanche 10 janvier,Elisabeth,14e,,,16:00 (court 6)
