@@ -76,7 +76,7 @@
    "Georges Carpentier": 22,
    "Moureu - Baudricourt": 21,
    "Poterne des Peupliers": 18,
-   "Cordelières": 12
+   "Cordelières": 11
   },
   "Mercredi 13 janvier": {
    "Elisabeth": 44,
@@ -308,5 +308,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-30 13:38:30"
+ "last_run": "2026-12-30 13:40:55"
 }
