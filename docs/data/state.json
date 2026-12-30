@@ -16,7 +16,6 @@
   "Mardi 12 janvier"
  ],
  "sentinel_days": [
-  "Mercredi 30 décembre",
   "Jeudi 31 décembre",
   "Samedi 02 janvier",
   "Dimanche 03 janvier",
@@ -308,5 +307,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-30 20:58:33"
+ "last_run": "2026-12-30 21:01:25"
 }
