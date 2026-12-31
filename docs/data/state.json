@@ -44,7 +44,7 @@
  "centres": {
   "Dimanche 10 janvier": {
    "Elisabeth": 15,
-   "Cordelières": 13,
+   "Cordelières": 12,
    "Rigoulot - La Plaine": 12,
    "Dunois": 10,
    "Moureu - Baudricourt": 7,
@@ -312,5 +312,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-31 09:38:32"
+ "last_run": "2026-12-31 09:41:09"
 }
