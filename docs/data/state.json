@@ -83,8 +83,8 @@
    "Elisabeth": 47,
    "Moureu - Baudricourt": 33,
    "Dunois": 26,
-   "Georges Carpentier": 20,
    "Poterne des Peupliers": 20,
+   "Georges Carpentier": 18,
    "Cordelières": 9
   },
   "Vendredi 08 janvier": {
@@ -312,5 +312,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2026-12-31 05:38:33"
+ "last_run": "2026-12-31 05:40:55"
 }
