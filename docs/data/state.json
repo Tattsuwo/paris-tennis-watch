@@ -60,7 +60,7 @@
    "Cordelières": 11
   },
   "Mercredi 13 janvier": {
-   "Elisabeth": 37,
+   "Elisabeth": 36,
    "Rigoulot - La Plaine": 34,
    "Dunois": 24,
    "Moureu - Baudricourt": 16,
@@ -295,5 +295,5 @@
   }
  },
  "alertes_libres": [],
- "last_run": "2027-01-01 00:52:26"
+ "last_run": "2027-01-01 00:54:30"
 }
