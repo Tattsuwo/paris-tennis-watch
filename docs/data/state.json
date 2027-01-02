@@ -72,7 +72,7 @@
   },
   "Vendredi 15 janvier": {
    "Rigoulot - La Plaine": 81,
-   "Elisabeth": 46,
+   "Elisabeth": 45,
    "Moureu - Baudricourt": 34,
    "Dunois": 28,
    "Poterne des Peupliers": 20,
@@ -325,5 +325,5 @@
  "alertes_libres": [
   "8e7db87dea5749fe"
  ],
- "last_run": "2027-01-02 08:06:27"
+ "last_run": "2027-01-02 08:08:26"
 }
