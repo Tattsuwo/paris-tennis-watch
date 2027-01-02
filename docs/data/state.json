@@ -72,8 +72,8 @@
   },
   "Vendredi 15 janvier": {
    "Rigoulot - La Plaine": 81,
-   "Elisabeth": 47,
-   "Moureu - Baudricourt": 35,
+   "Elisabeth": 46,
+   "Moureu - Baudricourt": 34,
    "Dunois": 28,
    "Poterne des Peupliers": 20,
    "Georges Carpentier": 16,
@@ -81,7 +81,7 @@
   },
   "Samedi 16 janvier": {
    "Rigoulot - La Plaine": 55,
-   "Elisabeth": 48,
+   "Elisabeth": 47,
    "Dunois": 24,
    "Moureu - Baudricourt": 19,
    "Cordelières": 17,
@@ -89,7 +89,7 @@
    "Poterne des Peupliers": 8
   },
   "Vendredi 08 janvier": {
-   "Rigoulot - La Plaine": 65,
+   "Rigoulot - La Plaine": 64,
    "Dunois": 28,
    "Elisabeth": 28,
    "Moureu - Baudricourt": 15,
@@ -325,5 +325,5 @@
  "alertes_libres": [
   "8e7db87dea5749fe"
  ],
- "last_run": "2027-01-02 08:04:46"
+ "last_run": "2027-01-02 08:06:27"
 }
