@@ -98,7 +98,7 @@
    "Cordelières": 9
   }
  },
- "horaires_ts": "2027-01-02 03:04:25",
+ "horaires_ts": "2027-01-02 03:14:33",
  "remplissage": {
   "Lundi 07 décembre": {
    "ouverture": "2026-11-23 02:32:21",
@@ -322,6 +322,8 @@
    "Rigoulot - La Plaine": "2027-01-02 00:01:22"
   }
  },
- "alertes_libres": [],
- "last_run": "2027-01-02 03:12:30"
+ "alertes_libres": [
+  "8e7db87dea5749fe"
+ ],
+ "last_run": "2027-01-02 03:14:33"
 }
