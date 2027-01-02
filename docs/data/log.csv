@@ -1,9 +1,4 @@
 timestamp,date_jeu,creneaux_dispo,centres_avec_dispo
-2026-12-03 06:24:27,Dimanche 13 décembre,54,7
-2026-12-03 06:24:27,Lundi 14 décembre,215,7
-2026-12-03 06:24:27,Mardi 15 décembre,217,7
-2026-12-03 06:24:27,Mercredi 16 décembre,137,7
-2026-12-03 06:24:27,Jeudi 17 décembre,225,7
 2026-12-03 06:26:26,Dimanche 13 décembre,54,7
 2026-12-03 06:26:26,Lundi 14 décembre,215,7
 2026-12-03 06:26:26,Mardi 15 décembre,217,7
@@ -103423,3 +103418,8 @@ timestamp,date_jeu,creneaux_dispo,centres_avec_dispo
 2027-01-02 06:22:28,Jeudi 14 janvier,220,7
 2027-01-02 06:22:28,Vendredi 15 janvier,239,7
 2027-01-02 06:22:28,Samedi 16 janvier,180,7
+2027-01-02 06:24:50,Mardi 12 janvier,223,7
+2027-01-02 06:24:50,Mercredi 13 janvier,135,7
+2027-01-02 06:24:50,Jeudi 14 janvier,220,7
+2027-01-02 06:24:50,Vendredi 15 janvier,239,7
+2027-01-02 06:24:50,Samedi 16 janvier,180,7
